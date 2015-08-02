@@ -1,4 +1,4 @@
-In order to insure that the master branch is always stable follow these steps:
+### In order to insure that the master branch is always stable follow these steps:
 
 1. Commit and push all your changes on your feature branch
 2. Checkout to master 
