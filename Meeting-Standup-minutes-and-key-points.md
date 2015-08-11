@@ -170,12 +170,11 @@ Ofek
 
 * Config file fixing
 * Added drop off zone
-* To build a test run script to run all test scripts with Greg
+* Fixed and upgrade runscript
 
 Carlo 
 
-* Humans and animals
-* Pretty much done - Moves in random directions
+* Humans and animals - Pretty much done - Moves in random directions
 * Collision avoidance....
 * Get incorporated by generation and GUI
 
