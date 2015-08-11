@@ -12,7 +12,7 @@ This function simply moves the entity forward by a distance in the direction it 
 
 This function turns the entity at right angles (90 degrees or pi/2 radians) either left or right depending on what is direction is passed.
 
-## rotate_relative(angle)
+### rotate_relative(angle)
 
 This function rotates the entity a certain angle from the entity's current angular displacement.
 
