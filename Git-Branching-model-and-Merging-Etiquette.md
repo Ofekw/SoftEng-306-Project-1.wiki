@@ -1,3 +1,13 @@
+##master
+
+The develop branch is for general development.
+Don't break the build. Test experimental features in separate branches.
+
+##(featureName)
+
+Create a feature branch for each feature - specifying the feature name.
+Feature is merged into master branch when complete. Follow instructions bellow on how to merge with master.
+
 ### In order to insure that the master branch is always stable follow these steps:
 
 1. Commit and push all your changes on your feature branch
