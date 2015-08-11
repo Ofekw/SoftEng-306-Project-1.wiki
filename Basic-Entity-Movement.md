@@ -26,7 +26,7 @@ This function makes the entity traverse to a specified coordinate by calling the
 
 ## Technical information:
 
-The move_forward() function simply increases the linear velocity of the robot until the distance is reached, while all the rotate/turning functions simply increase the angular velocity in the direction of the target angular displacement and decrease it incrementally as the entity's current angular displacement approaches the target. These functions also call a correct_theta() function which affords optimal error detection and correction algorithms.
+The move_forward() function simply increases the linear velocity of the robot until the distance is reached, while all the rotate/turning functions simply increase the angular velocity in the direction of the target angular displacement and decrease it incrementally as the entity's current angular displacement approaches the target. These functions also call a correct_theta() function which affords optimal error detection and correction for the robot state to align with the cardinal directions.
 
 
 
