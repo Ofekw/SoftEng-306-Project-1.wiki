@@ -16,7 +16,7 @@ These test must all pass to insure the application has launched properly and wil
 | | world map loaded into stage | |
 | | all entities launched | |
 
-###The following tests assume the all previous build tests 
+###The following tests assume the all previous build tests have passed
 
 ### All Robots
 | Action  | Expected Result | Result |
