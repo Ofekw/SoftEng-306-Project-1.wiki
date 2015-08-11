@@ -1,4 +1,18 @@
-# Movement
+## Movement
 
 Each dynamic entity inherits their state and generic behaviour (including Movement) from the Entity class. In this class there are a number of movement functions that allow the Entity to traverse the World Stage.
+
+There are a number of primary kinematic functions that can be called to fulfil a variety of tasks:
+
+### move_forward(distance)
+
+This function simply moves the entity forward by a distance in the direction it is currently facing.
+
+## turn(direction)
+
+This function turns the robot at right angles (90 degrees or pi/2 radians) either left or right depending on what is direction is passed.
+
+## face_direction(cardinal_direction)
+
+
 
