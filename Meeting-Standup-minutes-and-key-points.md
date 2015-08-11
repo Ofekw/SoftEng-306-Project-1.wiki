@@ -1,4 +1,4 @@
-## 28/07/2015
+## 28/07/2015 
 
 Agreed to use Python for the project. Haseeb, Carlo and Harry managed to convert existing C++ files to Python as starting point.
 
@@ -150,3 +150,50 @@ Haseeb - Moving around static element
 Carlo - Finishing off animal entities
 
 		- Human and animal Models
+
+##11/08/2015
+#What we did this week
+Patrick
+
+ * Dynamic and static collision
+
+Greg 
+* General robot file
+* Can create all robot types, but need to test carrier
+
+
+Alex and Jared
+
+* Finish off carrier supporting multiple pickers 
+
+Ofek 
+
+* Config file fixing
+* Added drop off zone
+* To build a test run script to run all test scripts with Greg
+
+Carlo 
+
+* Humans and animals
+* Pretty much done - Moves in random directions
+* Collision avoidance....
+* Get incorporated by generation and GUI
+
+Harry - Incorporate GUI
+	
+#To Do
+Harry and Ofek
+
+* To start writing up documentation and wiki and set up presentation for demo
+
+Haseeb and Greg
+ 
+* Focused on test framework
+
+Patrick 
+
+* Dynamic collision
+
+Alex and Jared 
+* Finish off carrier
+* Start documentation
