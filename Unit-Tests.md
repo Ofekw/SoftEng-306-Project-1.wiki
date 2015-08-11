@@ -16,3 +16,34 @@ These test must all pass to insure the application has launched properly and wil
 | | world map loaded into stage | |
 | | all entities launched | |
 
+###The following tests assume the all previous build tests 
+
+### All Robots
+| Action  | Expected Result | Result |
+| ------------- | ------------- | ------------- |
+||||
+
+### Pickers
+| Action  | Expected Result | Result |
+| ------------- | ------------- | ------------- |
+||||
+
+### Carriers
+| Action  | Expected Result | Result |
+| ------------- | ------------- | ------------- |
+||||
+
+### Worker (human)
+| Action  | Expected Result | Result |
+| ------------- | ------------- | ------------- |
+||||
+
+### Visitor (human)
+| Action  | Expected Result | Result |
+| ------------- | ------------- | ------------- |
+||||
+
+### Dog (animal)
+| Action  | Expected Result | Result |
+| ------------- | ------------- | ------------- |
+||||
