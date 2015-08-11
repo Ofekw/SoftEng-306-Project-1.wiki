@@ -8,11 +8,23 @@ There are a number of primary kinematic functions that can be called to fulfil a
 
 This function simply moves the entity forward by a distance in the direction it is currently facing.
 
-## turn(direction)
+### turn(direction)
 
-This function turns the robot at right angles (90 degrees or pi/2 radians) either left or right depending on what is direction is passed.
+This function turns the entity at right angles (90 degrees or pi/2 radians) either left or right depending on what is direction is passed.
 
-## face_direction(cardinal_direction)
+## rotate_relative(angle)
+
+This function rotates the entity a certain angle from the entity's current angular displacement.
+
+### face_direction(cardinal_direction)
+
+This function turns the entity to face one of the cardinal directions (North, East, West, or South).
+
+### goto(coordx, coordy)
+
+This function makes the entity traverse to a specified coordinate by calling the turn and face_direction functions above.
+
+
 
 
 
