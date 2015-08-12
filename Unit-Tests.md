@@ -5,16 +5,16 @@ These test must all pass to insure the application has launched properly and wil
 
 | Action  | Expected Result | Result |
 | ------------- | ------------- | ------------- |
-| Run application using `run.py`  | World map generated | [blank]  |
-| | Orchard rows generated | |
-| | Robot Entities run file generated | |
-| | Human Entities run file generated | |
-| | Animal Entities run file generated | |
-| | all generated entities initialized in world file  | |
-| | roscore has started | |
-| | stage has started | |
-| | world map loaded into stage | |
-| | all entities launched | |
+| Run application using `run.py`  | World map generated | [pass]  |
+| | Orchard rows generated | [pass] |
+| | Robot Entities run file generated | [pass] |
+| | Human Entities run file generated | [pass] |
+| | Animal Entities run file generated | [pass] |
+| | all generated entities initialized in world file  | [pass] |
+| | roscore has started | [pass] |
+| | stage has started | [pass] |
+| | world map loaded into stage | [pass] |
+| | all entities launched | [pass] |
 
 ###The following tests assume the all previous build tests have passed
 
