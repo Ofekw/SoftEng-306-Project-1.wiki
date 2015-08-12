@@ -18,7 +18,12 @@ So we had issues with using rostest to initiate a new stage on each function cal
 
 ### How To Run A Test
 
-Use this if you're running your individual tests
+Initial Setup : 
+
+* add "export PYTHONPATH=$PYTHONPATH:~/SoftEng-306-Project-1" to your .bashrc file
+* rosmake your s306Project1 folder
+
+Individual Tests:
 
 * run roscore
 * run stage
