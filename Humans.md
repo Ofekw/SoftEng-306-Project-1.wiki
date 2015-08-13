@@ -16,6 +16,10 @@ This function works by first generating a random x coordinate between -40 and 40
 
 Visitor will then append three goto_yx(coordX, coordY) functions to the action stack. The first action that should be performed is a goto movement that moves the Visitor vertically towards a y coordinate of -15; goto_yx(currentX, -15). This is done to place the Visitor in an area without any orchard rows. The next action is then moving the visitor horizontally towards the randomly generated x coordinate; goto_yx(randX, -15). Finally the visitor will move towards the random coordinate; goto_yx(randX, randY).
 
+###random_nav()
+
+This random navigation is very simple. It just randomly chooses a cardinal direction, turns to that direction, then moves forward between 15 to 30 metres.
+
 ##Collision Avoidance
 
 The Visitor has a very basic level of collision avoidance. If an object is detected in front of it, it will stop movement, turn right, then move forward. It will always try to perform that set of actions whenever it detects a possible collision.
