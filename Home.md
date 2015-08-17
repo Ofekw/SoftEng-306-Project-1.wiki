@@ -8,3 +8,7 @@ terrain, kiwifruit vines, the supporting pergola structure and weeds; it must al
 agents, including animals, tractors and people with different roles or behaviours.
 The harvesting robots must be able to drive through the environment, while performing obstacle
 avoidance. 
+
+
+# Week 4 Alpha Demo
+https://docs.google.com/presentation/d/1GV0QSyZGotD0vph5e2w0grYIZAEsAtlA0Utg62jQHmA/edit?usp=sharing
