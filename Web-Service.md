@@ -1,0 +1,1 @@
+#Remote status of entities
