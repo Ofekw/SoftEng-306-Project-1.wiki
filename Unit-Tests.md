@@ -1,4 +1,6 @@
-All tests can by run by calling `test.py`
+All tests can by run by calling `python test.py`
+Test results can be viewed in the `tests.log` file.
+
 
 ## Build acceptance tests
 These test must all pass to insure the application has launched properly and will be run via the 
