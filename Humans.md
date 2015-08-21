@@ -20,6 +20,17 @@ Visitor will then append three goto_yx(coordX, coordY) functions to the action s
 
 This random navigation is very simple. It just randomly chooses a cardinal direction, turns to that direction, then moves forward between 15 to 30 metres.
 
+##Worker
+
+The simulated world will also include Workers navigating around the orchard. However the workers have been taught to be aware of the robots movements. We interpreted this as that the workers should actively try to avoid being in the same vicinity as another robot.
+
+The behaviour of the Worker entity is involves first navigating to an orchard row that is not occupied by any robots, then patrolling the row up and down. If the Worker detects that a robot has entered the row it is currently in, it will then attempt to leave the row. It will leave the row either through the north or the south exit, depending on where the robot entered from. It then moves east, and attempts to find another empty orchard row to navigate.
+
+###define_orchard_row_gaps()
+
+This function will read from config.properties file, and then generate pairs of x coordinates that correspond to the coordinates of the orchard rows. It will stores these values into an array. This allows the Worker to know where the orchard rows are, and thus be able to navigate to those rows.
+
+
 ##Collision Avoidance
 
 The Visitor has a very basic level of collision avoidance. If an object is detected in front of it, it will stop movement, turn right, then move forward. It will always try to perform that set of actions whenever it detects a possible collision.
