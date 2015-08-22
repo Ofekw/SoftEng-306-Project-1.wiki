@@ -179,8 +179,9 @@ Carlo
 * Get incorporated by generation and GUI
 
 Harry 
-*Special feature
-*GUI advanced capabilities
+
+* Special feature
+* GUI advanced capabilities
 	
 #To Do
 Harry and Ofek
