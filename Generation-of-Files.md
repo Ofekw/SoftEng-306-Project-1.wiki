@@ -5,5 +5,19 @@ The world file is done by the "generateWorld" script. It creates the boundary an
 Generation of the entity files are done by the "generateEntity" script which generates script for each type of robot and the number for each type is determined in the config file. The generation is done by using a template file for each entity type and changing the constructor to have the correct inputs like id number and initial x and y values. 
 The "generateEntity" script also writes to the world file to include the robot models and their initial positions.
 
+#### Adding New Entities
+To add new entities to be generated, the following files are needed:
+* Class file
+* Model file (.inc)
+* Template file (.template)
+
+Complete the steps below to ensure files are generated correctly:
+
+1. Include model file of the entity at the top of the [World Template](https://github.com/Ofekw/SoftEng-306-Project-1/blob/master/world/templates/myworld.template)
+1. Add entity name to the robot_type list(Line 33) in [generateEntity](https://github.com/Ofekw/SoftEng-306-Project-1/blob/master/generateEntity.py) *
+
+*The entity name(case-sensitive) must be same as the class name and the model name.
+
+
 ##Obstacle Generation
-Two types of obstacles are generated at random positions between the orchard rows. The number generated are also based on the config file. This is done by the "generateObstacle" script which writes to the world file. 
+Obstacles are placed at random positions along the trees to block the path of the robots but are not placed too close to each other so that the robot can still navigate around the obstacles. The number generated are also based on the config file.
