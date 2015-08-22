@@ -100,7 +100,7 @@ Harry - No 3.4 python, 2.7.6 is key
 		- Enumified stuff
 		- GUI, needs multi threading.
 
-			still working on. noone likes multithreading . nly GUI or ros can run at one time
+			still working on. Noone likes multithreading . Only GUI or ros can run at one time
 
 Haseeb - Moving object collision
 
@@ -178,7 +178,9 @@ Carlo
 * Collision avoidance....
 * Get incorporated by generation and GUI
 
-Harry - Incorporate GUI
+Harry 
+*Special feature
+*GUI advanced capabilities
 	
 #To Do
 Harry and Ofek
