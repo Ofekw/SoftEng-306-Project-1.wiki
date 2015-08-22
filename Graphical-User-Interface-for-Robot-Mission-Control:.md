@@ -23,6 +23,8 @@ Carrying capacity (The current number of kiwifruits they are holding / the max t
 
 The last tab displays the laser rangers for the Robot Picker robots. Currently it will display the first 4 robot's laser displays. The laser displays allow the user to see exactly what the robots are seeing in the Kiwifruit orchard. This is updated in real time through multithreading techniques.
 
+The below diagram indicates how the GUI and also the webservice uses multithreading to obtain the most recent data in a consistent and real-time fashion.
+
 
 
 
