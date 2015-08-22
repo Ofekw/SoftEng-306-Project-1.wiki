@@ -21,7 +21,10 @@ Theta (The angle in radians from the horizontal zero line)
 For robot pickers and carriers specifically:
 Carrying capacity (The current number of kiwifruits they are holding / the max they can hold).
 
-The last tab
+The last tab displays the laser rangers for the Robot Picker robots. Currently it will display the first 4 robot's laser displays. The laser displays allow the user to see exactly what the robots are seeing in the Kiwifruit orchard. This is updated in real time through multithreading techniques.
+
+
+
 
  
 
