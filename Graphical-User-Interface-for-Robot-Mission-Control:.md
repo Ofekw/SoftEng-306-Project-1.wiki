@@ -6,6 +6,22 @@ The GUI allows much clearer and easier observation of state than reading state t
 
 We employed the MVC or Model-View-Controller paradigm for the major state displays. All state data is controlled and produced by the Entity threads and is consistently written to a single model. This data forms a consistent model and is read safety by different threads using the data, including the GUI threads and Webservice threads. All those threads dependent on the entity state model are notified in real time of changes in the model and thus form a consistent view of the data.
 
+The first tab displays the status overview of the Kiwifruit orchard, including information such as the pickers currently in queue for pickup, the pickers that are target for pickup by the carriers as well as the total kiwifruits collected and number of collections:
+
+After this initial tab, there are a number of tabs for different Entity subclasses, including Robot Pickers, Carriers, Humans and Animals. This modularity allows for easy switching between viewing the states of different entities. 
+
+Each Entity displays:
+Name (its current Entity ID)
+Type (The type of Entity it is)
+Current action (The action the entity is currently carrying out)
+X Position (The X coordinate of the entity on the Stage)
+Y Position (The Y coordinate of the entity on the Stage)
+Theta (The angle in radians from the horizontal zero line)
+
+For robot pickers and carriers specifically:
+Carrying capacity (The current number of kiwifruits they are holding / the max they can hold).
+
+The last tab
 
  
 
