@@ -76,6 +76,6 @@ These test must all pass to insure the application has launched properly and wil
 | ------------- | ------------- | ------------- |
 | Picker Update | Create Picker pic.sta file, see if GUI updates accordingly | [pass] |
 | Carrier Update | Create Carrier car.sta file, see if GUI updates accordingly | [pass] |
-| Visitor Update | Create Visitor Xvis.sta file, see if GUI updates accordingly| [pass] |
+| Visitor Update | Create Visitor vis.sta file, see if GUI updates accordingly| [pass] |
 | Worker Update | Create Worker wor.sta file, see if GUI updates accordingly | [pass] |
 | Animal Update | Create Animal ani.sta file, see if GUI updates accordingly | [pass] |
