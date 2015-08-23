@@ -59,14 +59,14 @@ These test must all pass to insure the application has launched properly and wil
 ### Worker (human)
 | Action  | Expected Result | Result |
 | ------------- | ------------- | ------------- |
-||||
+| Setup | Worker Default Field Setup, Topic Setup | [pass] |
 
 ### Visitor (human)
 | Action  | Expected Result | Result |
 | ------------- | ------------- | ------------- |
-||||
+| Setup | Visitor Default Field Setup, Topic Setup | [pass] |
 
 ### Dog (animal)
 | Action  | Expected Result | Result |
 | ------------- | ------------- | ------------- |
-||||
+| Setup | Animal Default Field Setup, Topic Setup | [pass] |
