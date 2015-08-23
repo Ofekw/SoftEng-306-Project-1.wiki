@@ -6,10 +6,10 @@ Generation of the entity files are done by the "generateEntity" script which gen
 The "generateEntity" script also writes to the world file to include the robot models and their initial positions.
 
 #### Adding New Entities
-To add new entities to be generated, the following files are needed:
-* Class file
-* Model file (.inc)
-* Template file (.template)
+To add new entities to be generated, the following files are needed and placed in their specific directory:
+* Class file in 'se306Project1/src'
+* Model file in '/world/objects' (.inc)
+* Template file in '/world/templates' (.template)
 
 Complete the steps below to ensure files are generated correctly:
 
