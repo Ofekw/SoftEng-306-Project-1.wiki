@@ -9,8 +9,10 @@ Arguments can be given to the launcher to launch in different modes like:
 Eg: "./run.py -d" for debugging
 
 ### Debugging
+This mode will enable debugging during runtime
 
 ### Testing 
 This mode will generate the required files like the world and entities but will not start the world and the gui
 
 ### Webservice
+This mode will launch the project normally and starts the webservice feature
