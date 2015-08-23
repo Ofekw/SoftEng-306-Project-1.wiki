@@ -1,4 +1,4 @@
-All tests can by run by calling `python test.py` or 'python test.py -v' for a more descriptive output.
+All tests can by run by calling `python test.py` (add "-v "for a more descriptive output)
 Test results can be viewed in full form from the `tests.log` file.
 
 
@@ -70,3 +70,12 @@ These test must all pass to insure the application has launched properly and wil
 | Action  | Expected Result | Result |
 | ------------- | ------------- | ------------- |
 | Setup | Animal Default Field Setup, Topic Setup | [pass] |
+
+### GUI
+| Action  | Expected Result | Result |
+| ------------- | ------------- | ------------- |
+| GUI Picker Update | Create Picker Xpic.sta file, Check If fields update using that file | [pass] |
+| GUI Carrier Update | Create Carrier Xcar.sta file, Check If fields update using that file | [pass] |
+| GUI Visitor Update | Create Visitor Xvis.sta file, Check If fields update using that file | [pass] |
+| GUI Worker Update | Create Visitor Xwor.sta file, Check If fields update using that file | [pass] |
+| GUI Animal Update | Create Visitor Xani.sta file, Check If fields update using that file | [pass] |
