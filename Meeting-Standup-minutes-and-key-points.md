@@ -77,7 +77,6 @@ Haseeb - Collision with moving entities
 Carlo - moving entities - Workers, Visitors and Dogs
 
 ##7/8/2015
-ROS meeting 4
 #What we did this week
 Patrick - 	 Ai moving around world
 
@@ -254,5 +253,7 @@ Patrick
 Ofek
 *  Web Service special feature
 * Admin stuff
+
+PLEASE SEE: https://github.com/Ofekw/SoftEng-306-Project-1/issues/112
 
 Everyone - Make sure all issues on github assigned to you are closed. Make sure everything is documented, commented, and cleaned up.
