@@ -8,6 +8,8 @@ We employed the MVC or Model-View-Controller paradigm for the major state displa
 
 The first tab displays the status overview of the Kiwifruit orchard, including information such as the pickers currently in queue for pickup, the pickers that are target for pickup by the carriers as well as the total kiwifruits collected and number of collections:
 
+![Status overview tab](https://github.com/Ofekw/SoftEng-306-Project-1/blob/master/resources/statusOverview.png?raw=true)
+
 After this initial tab, there are a number of tabs for different Entity subclasses, including Robot Pickers, Carriers, Humans and Animals. This modularity allows for easy switching between viewing the states of different entities. 
 
 Each Entity displays:
@@ -21,7 +23,19 @@ Theta (The angle in radians from the horizontal zero line)
 For robot pickers and carriers specifically:
 Carrying capacity (The current number of kiwifruits they are holding / the max they can hold).
 
-The last tab displays the laser rangers for the Robot Picker robots. Currently it will display the first 4 robot's laser displays. The laser displays allow the user to see exactly what the robots are seeing in the Kiwifruit orchard. This is updated in real time through multithreading techniques.
+![Robot States](https://github.com/Ofekw/SoftEng-306-Project-1/blob/master/resources/robot_states.JPG?raw=true)
+Robot tabs
+
+![Other Entity tabs](https://github.com/Ofekw/SoftEng-306-Project-1/blob/master/resources/other_entity_states.JPG?raw=true)
+Other Entity tabs
+
+
+The last tab displays the laser rangers for the Robot Picker robots. Currently it will display the first 4 robot's laser displays. The laser displays allow the user to see exactly what the robots are seeing in the Kiwifruit orchard. This is updated in real time through multithreading techniques:
+
+![Lasers](https://github.com/Ofekw/SoftEng-306-Project-1/blob/master/resources/lasers.png?raw=true)
+Laser-Rangers tab
+
+
 
 The below diagram indicates how the GUI and also the webservice uses multithreading to obtain the most recent data in a consistent and real-time fashion.
 
