@@ -1,7 +1,6 @@
 # How To Create Tests
 
-### Background:
-So we had issues with using rostest to initiate a new stage on each function call, but there doesn't seem to be any support for it. Instead we're using regular python testing, and Ofek should have a build script up and running soon to first, run roscore, then for each test file... run stage, then when the test is finished close it and continue to the next test.
+Update: Test Script up and running, see below. Currently using rostest for better logging and output, still using script to create a new stage per test file.
 
 ### Test Writing Conventions
 
@@ -10,7 +9,6 @@ So we had issues with using rostest to initiate a new stage on each function cal
 * Class name within Test File will have the same name as the file
 * Class will inherit from unittest.TestCase and TestModule
 * Each test function within the class will have the format of "test_[Description]"
-* Each test function will have "self.print_function_name(inspect.stack()[0][3])" as the first line. This is for debugging purposes and logging. The contents of the test will be sent to an output file soon, so it will be good in that aspect.
 
 ### Important Notes
 
@@ -29,6 +27,10 @@ Individual Tests:
 * run stage
 * run the test how you'd run any other python file e.g. rosrun se306Project1 Test_Robot_goto.py (make sure they're executable)
 * restart stage before running the test again, or any other test. 
+
+Run All Tests:
+
+Open terminal at project root (~/SoftEng-306-Project1/), use command "python test.py" (use "-v" for more descriptive output)
 
 ### Template For Code
 
