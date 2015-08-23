@@ -10,6 +10,8 @@ The first thing to take notice of is the node /stageros. This is the stage of th
 ### Worker and Robots Rosgraph
 ![Worker and Robots Rosgraph](https://github.com/Ofekw/SoftEng-306-Project-1/blob/master/resources/worker-and-robots-rosgraph.png?raw=true)
 Now only having 1 worker, picker, carrier and the carrier queue, it is much easier to see the topics without getting overwhelmed. 
-* The worker is subscribed to the picker_position topic in order to find out if it should navigate out of a row a picker is already occupying.
-
+* The picker sends it's location along the picker_position topic.
+* The picker is also subscribed to the carrier_kiwi_transfer topic which signals if a transfer should be initiated.
+* The worker is subscribed to the picker_position and carrier_position topic in order to find out if it should navigate out of a row a robot is already occupying.
+* The carrier and carrier_queue interactions can be [found here](https://github.com/Ofekw/SoftEng-306-Project-1/wiki/The-Carrier-Queue) in more detail
 
