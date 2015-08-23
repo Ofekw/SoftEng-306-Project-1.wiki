@@ -20,13 +20,17 @@ This function rotates the entity a certain angle from the entity's current angul
 
 This function turns the entity to face one of the cardinal directions (North, East, West, or South).
 
-### goto(coordx, coordy)
+### goto_xy(coordx, coordy) & goto_yx(coordx, coordy)
 
-This function makes the entity traverse to a specified coordinate by calling the turn and face_direction functions above.
+This function makes the entity traverse to a specified coordinate by calling the turn and face_direction functions above. The difference is goto_xy moves horizontally first and then vertically, and vice-versa for goto_yx.
+
+![Goto functions](https://github.com/Ofekw/SoftEng-306-Project-1/blob/master/resources/goto.png?raw=true)
 
 ## Technical information:
 
 The move_forward() function simply increases the linear velocity of the robot until the distance is reached, while all the rotate/turning functions simply increase the angular velocity in the direction of the target angular displacement and decrease it incrementally as the entity's current angular displacement approaches the target. These functions also call a correct_theta() function which affords optimal error detection and correction for the robot state to align with the cardinal directions.
+
+![Correct Theta function (self-correction)](https://github.com/Ofekw/SoftEng-306-Project-1/blob/master/resources/correct_theta.png?raw=true)
 
 
 
