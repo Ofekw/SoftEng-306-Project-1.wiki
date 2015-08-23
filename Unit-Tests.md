@@ -74,8 +74,8 @@ These test must all pass to insure the application has launched properly and wil
 ### GUI
 | Action  | Expected Result | Result |
 | ------------- | ------------- | ------------- |
-| GUI Picker Update | Create Picker Xpic.sta file, Check If fields update using that file | [pass] |
-| GUI Carrier Update | Create Carrier Xcar.sta file, Check If fields update using that file | [pass] |
-| GUI Visitor Update | Create Visitor Xvis.sta file, Check If fields update using that file | [pass] |
-| GUI Worker Update | Create Visitor Xwor.sta file, Check If fields update using that file | [pass] |
-| GUI Animal Update | Create Visitor Xani.sta file, Check If fields update using that file | [pass] |
+| Picker Update | Create Picker Xpic.sta file, Check If fields update using that file | [pass] |
+| Carrier Update | Create Carrier Xcar.sta file, Check If fields update using that file | [pass] |
+| Visitor Update | Create Visitor Xvis.sta file, Check If fields update using that file | [pass] |
+| Worker Update | Create Visitor Xwor.sta file, Check If fields update using that file | [pass] |
+| Animal Update | Create Visitor Xani.sta file, Check If fields update using that file | [pass] |
