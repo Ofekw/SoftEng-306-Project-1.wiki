@@ -23,7 +23,7 @@ These test must all pass to insure the application has launched properly and wil
 ### All Robots
 | Action  | Expected Result | Result |
 | ------------- | ------------- | ------------- |
-| Face Direction Function | Face South| [pass]|
+| Face Direction Function         | Face South| [pass]|
 | | Face East | [pass] |
 | | Face North | [pass] |
 | | Face South | [pass] |
