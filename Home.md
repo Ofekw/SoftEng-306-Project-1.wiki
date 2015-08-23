@@ -1,6 +1,8 @@
 #Welcome to the SoftEng-306-Project-1 (Team FloppyDisk) wiki:
 Swarm Robotic simulation using Robot Operating System
 
+![ROS](https://github.com/Ofekw/SoftEng-306-Project-1/blob/master/resources/ros.png?raw=true)
+
 #Project Description
 The simulation must model different types of harvesting robots, including their interactions
 with each other and their environment. The environment will include static elements such as the
