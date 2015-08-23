@@ -23,17 +23,17 @@ These test must all pass to insure the application has launched properly and wil
 ### All Robots
 | Action  | Expected Result | Result |
 | ------------- | ------------- | ------------- |
-||||
+| |||
 
 ### Pickers
 | Action  | Expected Result | Result |
 | ------------- | ------------- | ------------- |
-||||
+| Send location to carrier | Picker location updated in carrier array | [pass] |
 
 ### Carriers
 | Action  | Expected Result | Result |
 | ------------- | ------------- | ------------- |
-||||
+| Receive location from picker | Picker location updated in array | [pass] |
 
 ### Worker (human)
 | Action  | Expected Result | Result |
