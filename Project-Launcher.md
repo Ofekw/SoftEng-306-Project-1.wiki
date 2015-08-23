@@ -1,0 +1,9 @@
+## Launch File
+The project can be started by executing run.py. The launcher will call all the required functions like generateEntity, generateWorld, roscore and ros_stage automatically. 
+
+Arguments can be given to the launcher to launch in different modes like:
+* -d for Debugger
+* -t for Testing
+* -w for Webservice
+
+Eg: "./run.py -d" for debugging
