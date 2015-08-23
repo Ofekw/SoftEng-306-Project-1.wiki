@@ -15,6 +15,7 @@ Complete the steps below to ensure files are generated correctly:
 
 1. Include model file of the entity at the top of the [World Template](https://github.com/Ofekw/SoftEng-306-Project-1/blob/master/world/templates/myworld.template)
 1. Add entity name to the robot_type list(Line 33) in [generateEntity](https://github.com/Ofekw/SoftEng-306-Project-1/blob/master/generateEntity.py) *
+1. Include in the [config.properties](https://github.com/Ofekw/SoftEng-306-Project-1/blob/master/config.properties), the number of robots. Eg: '(Entity_Name).number=2'
 
 *The entity name(case-sensitive) must be same as the class name and the model name.
 
