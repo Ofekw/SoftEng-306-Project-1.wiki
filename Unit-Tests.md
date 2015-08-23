@@ -1,5 +1,5 @@
-All tests can by run by calling `python test.py`
-Test results can be viewed in the `tests.log` file.
+All tests can by run by calling `python test.py` or 'python test.py -v' for a more descriptive output.
+Test results can be viewed in full form from the `tests.log` file.
 
 
 ## Build acceptance tests
@@ -23,7 +23,8 @@ These test must all pass to insure the application has launched properly and wil
 ### All Robots
 | Action  | Expected Result | Result |
 | ------------- | ------------- | ------------- |
-| |||
+| Face Direction Function | Face South| [pass]|
+| | Face East| [pass]|
 
 ### Pickers
 | Action  | Expected Result | Result |
