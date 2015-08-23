@@ -4,7 +4,7 @@ Using multithreading, the GUI asynchronously fetches the status for primary enti
 
 The GUI allows much clearer and easier observation of state than reading state through print statements to a terminal. We also found it to be extremely useful for development of Entity behaviours and debugging such behaviours and code expectations
 
-We employed the MVC or Model-View-Controller paradigm for the major state displays. All state data is controlled and produced by the Entity threads and is consistently written to a single model. This data forms a consistent model and is read safety by different threads using the data, including the GUI threads and Webservice threads. All those threads dependent on the entity state model are notified in real time of changes in the model and thus form a consistent view of the data.
+We employed the MVC or Model-View-Controller paradigm for the major state displays. All state data is controlled and produced by the Entity threads and is consistently written to a single model. This data forms a consistent model and is read safely by different threads using the data, including the GUI threads and Webservice threads. All those threads dependent on the entity state model are notified in real time of changes in the model and thus form a consistent view of the data.
 
 The first tab displays the status overview of the Kiwifruit orchard, including information such as the pickers currently in queue for pickup, the pickers that are target for pickup by the carriers as well as the total kiwifruits collected and number of collections:
 
