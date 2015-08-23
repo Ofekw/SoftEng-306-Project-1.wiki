@@ -1,3 +1,0 @@
-The Carrier Queue
-
-The Carrier_Queue acts as a decentralised control center for the carriers. ......
