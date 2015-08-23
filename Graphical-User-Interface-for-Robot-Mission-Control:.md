@@ -14,15 +14,17 @@ The first tab displays the status overview of the Kiwifruit orchard, including i
 After this initial tab, there are a number of tabs for different Entity subclasses, including Robot Pickers, Carriers, Humans and Animals. This modularity allows for easy switching between viewing the states of different entities. 
 
 ## Each Entity displays:
+
 Name (its current Entity ID)
-Type (The type of Entity it is)
-Current action (The action the entity is currently carrying out)
-X Position (The X coordinate of the entity on the Stage)
-Y Position (The Y coordinate of the entity on the Stage)
-Theta (The angle in radians from the horizontal zero line)
+
+* Type (The type of Entity it is)
+* Current action (The action the entity is currently carrying out)
+* X Position (The X coordinate of the entity on the Stage)
+* Y Position (The Y coordinate of the entity on the Stage)
+* Theta (The angle in radians from the horizontal zero line)
 
 For robot pickers and carriers specifically:
-Carrying capacity (The current number of kiwifruits they are holding / the max they can hold).
+* Carrying capacity (The current number of kiwifruits they are holding / the max they can hold).
 
 ## Robot tabs
 ![Robot States](https://github.com/Ofekw/SoftEng-306-Project-1/blob/master/resources/robot_states.JPG?raw=true)
