@@ -8,12 +8,12 @@ We employed the MVC or Model-View-Controller paradigm for the major state displa
 
 The first tab displays the status overview of the Kiwifruit orchard, including information such as the pickers currently in queue for pickup, the pickers that are target for pickup by the carriers as well as the total kiwifruits collected and number of collections:
 
-## Status overview tab
+### Status overview tab
 ![Status overview tab](https://github.com/Ofekw/SoftEng-306-Project-1/blob/master/resources/statusOverview.png?raw=true)
 
 After this initial tab, there are a number of tabs for different Entity subclasses, including Robot Pickers, Carriers, Humans and Animals. This modularity allows for easy switching between viewing the states of different entities. 
 
-## Each Entity displays:
+### Each Entity displays:
 
 Name (its current Entity ID)
 
@@ -26,7 +26,7 @@ Name (its current Entity ID)
 For robot pickers and carriers specifically:
 * Carrying capacity (The current number of kiwifruits they are holding / the max they can hold).
 
-## Robot tabs
+### Robot tabs
 ![Robot States](https://github.com/Ofekw/SoftEng-306-Project-1/blob/master/resources/robot_states.JPG?raw=true)
 
 
@@ -35,9 +35,8 @@ For robot pickers and carriers specifically:
 
 
 
+### Laser-Rangers tab
 The last tab displays the laser rangers for the Robot Picker robots. Currently it will display the first 4 robot's laser displays. The laser displays allow the user to see exactly what the robots are seeing in the Kiwifruit orchard. This is updated in real time through multithreading techniques:
-
-## Laser-Rangers tab
 ![Lasers](https://github.com/Ofekw/SoftEng-306-Project-1/blob/master/resources/lasers.png?raw=true)
 
 
