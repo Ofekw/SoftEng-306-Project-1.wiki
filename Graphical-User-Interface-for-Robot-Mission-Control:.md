@@ -30,7 +30,7 @@ For robot pickers and carriers specifically:
 ![Robot States](https://github.com/Ofekw/SoftEng-306-Project-1/blob/master/resources/robot_states.JPG?raw=true)
 
 
-## Other Entity tabs
+### Other Entity tabs
 ![Other Entity tabs](https://github.com/Ofekw/SoftEng-306-Project-1/blob/master/resources/other_entity_states.JPG?raw=true)
 
 
@@ -39,10 +39,18 @@ For robot pickers and carriers specifically:
 The last tab displays the laser rangers for the Robot Picker robots. Currently it will display the first 4 robot's laser displays. The laser displays allow the user to see exactly what the robots are seeing in the Kiwifruit orchard. This is updated in real time through multithreading techniques:
 ![Lasers](https://github.com/Ofekw/SoftEng-306-Project-1/blob/master/resources/lasers.png?raw=true)
 
+### Static detection using laser rangers
+![Static laser detection](https://github.com/Ofekw/SoftEng-306-Project-1/blob/master/resources/laser_static.png?raw=true)
 
+### Dynamic detection using laser rangers
+![Laser dynamic detection](https://github.com/Ofekw/SoftEng-306-Project-1/blob/master/resources/laser_dynamic.png?raw=true)
 
+### Multithreading and using the MVC pattern for GUI:
 
-The below diagram indicates how the GUI and also the webservice uses multithreading to obtain the most recent data in a consistent and real-time fashion.
+The below diagram indicates how the GUI and also the webservice uses multithreading to obtain the most recent data in a consistent and real-time fashion:
+
+![Multithreading MVC diagram](https://github.com/Ofekw/SoftEng-306-Project-1/blob/master/resources/Multithreading.JPG?raw=true)
+
 
 
 
