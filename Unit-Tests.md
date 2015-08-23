@@ -24,7 +24,27 @@ These test must all pass to insure the application has launched properly and wil
 | Action  | Expected Result | Result |
 | ------------- | ------------- | ------------- |
 | Face Direction Function | Face South| [pass]|
-| | Face East| [pass]|
+| | Face East | [pass] |
+| | Face North | [pass] |
+| | Face South | [pass] |
+| Turn Function | Turn Right | [pass] |
+| | Turn Left | [pass] |
+| Go To XY Function | Move Right | [pass] |
+| | Move Left | [pass] |
+| | Move Up | [pass] |
+| | Move Down | [pass] |
+| | Move Diagonal Up then Right | [pass] |
+| | Move Diagonal Down then Left| [pass] |
+| | Move Diagonal Up then Left | [pass] |
+| | Move Diagonal Down then Right | [pass] |
+| Go To YX Function | Move Right | [pass] |
+| | Move Left | [pass] |
+| | Move Up | [pass] |
+| | Move Down | [pass] |
+| | Move Diagonal Up then Right | [pass] |
+| | Move Diagonal Down then Left| [pass] |
+| | Move Diagonal Up then Left | [pass] |
+| | Move Diagonal Down then Right | [pass] |
 
 ### Pickers
 | Action  | Expected Result | Result |
