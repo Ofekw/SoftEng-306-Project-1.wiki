@@ -199,3 +199,60 @@ Patrick
 Alex and Jared 
 * Finish off carrier
 * Start documentation
+
+
+##18/08/2015
+#TODO
+Greg
+*Obstacles generation
+
+Haseeb
+* Lots of unit tests and acceptance tests
+
+Carlo 
+* Finish entities
+* Testing for entitites
+
+Ofek
+* Testing suite (test automation)
+
+Patrick
+* Fix AI
+
+Alex and Jared
+* Fix carriers
+
+Harry
+* Test and docs and cleaning
+
+
+##21/08/2015
+Haseeb
+* Finish up GUI Testing, Implement Laser Scanner Testing, Increase Test Coverage where possible
+
+Carlo
+* Phasing, tweaking entity AI
+
+Jared
+* Unit Testing
+* Making sure carriers work in different configs
+* Queue status update
+
+Alex
+* Configurable capacity
+* doco
+
+Greg
+* Pickers spawn in one row, all other entities behind it. Change spawning locations to improve AI, fix bugs with run script
+
+Harry
+* Adding tabs, GUI changes/improvements
+
+Patrick
+* AI tweaking/major improvements
+
+Ofek
+*  Web Service special feature
+* Admin stuff
+
+Everyone - Make sure all issues on github assigned to you are closed. Make sure everything is documented, commented, and cleaned up.
