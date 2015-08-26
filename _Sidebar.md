@@ -6,7 +6,7 @@
 * [1.2 Project differentiators][pDiff]
 
 ##2.0 User Manual 
-* [2.1 Project Configuration][NotDone]
+* [2.1 Project Configuration][projectConfiguration]
 * [2.2 Launching the program][NotDone]
 * [2.3 Using the GUI][usingGui]
 * [2.4 Using the Webservice][NotDone]
@@ -43,6 +43,7 @@
 * [Week 4 Progress Demo Slides][w4slides]
 * [Week 6 Final Demo Slides][w6slides]
 
+[projectConfiguration]:https://github.com/Ofekw/SoftEng-306-Project-1/wiki/2.1-Project-Configuration
 [fileGeneration]:https://github.com/Ofekw/SoftEng-306-Project-1/wiki/3.1.2-File-Generation
 [carrierQueue]: https://github.com/Ofekw/SoftEng-306-Project-1/wiki/The-Carrier-Queue
 [robotCarrier]: https://github.com/Ofekw/SoftEng-306-Project-1/wiki/3.2.3-Robot-Carrier
