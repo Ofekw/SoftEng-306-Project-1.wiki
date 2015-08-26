@@ -29,6 +29,10 @@
 * [3.2.5 Animals][home]
 * [3.2.6 Tractor??][home]
 
+3.3 Special services and features
+* [3.3.1 Graphical User Interface (GUI)][home]
+* [3.3.2 Webservice robot display][home]
+
 ##4.0 Project Planning and management
 * [4.1 Project plan][home]
 * [4.2 Meeting minutes][home]
