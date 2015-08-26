@@ -26,6 +26,7 @@
 * [3.2.1 Entity Superclass][NotDone]
 * [3.2.2 Robot Pickers][NotDone]
 * [3.2.3 Robot Carriers][robotCarrier]
+* [3.2.3 Carrier Queue (Change numbers after everyone has done their part)][carrierQueue]
 * [3.2.4 Humans][NotDone]
 * [3.2.5 Animals][NotDone]
 * [3.2.6 Tractor??][NotDone]
@@ -43,6 +44,7 @@
 * [Week 4 Progress Demo Slides][w4slides]
 * [Week 6 Final Demo Slides][w6slides]
 
+[carrierQueue]: https://github.com/Ofekw/SoftEng-306-Project-1/wiki/The-Carrier-Queue
 [robotCarrier]: https://github.com/Ofekw/SoftEng-306-Project-1/wiki/3.2.3-Robot-Carrier
 [entityTopics]: https://github.com/Ofekw/SoftEng-306-Project-1/wiki/3.2.7-Entity-Topics
 [home]: https://github.com/Ofekw/SoftEng-306-Project-1/wiki
