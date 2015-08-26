@@ -19,8 +19,7 @@
 ## 3.0 Documentation
 3.1 Launch Infrastructure
 * [3.1.1 Run script][NotDone]
-* [3.1.2 World Generation][NotDone]
-* [3.1.3 Entity Generation][NotDone]
+* [3.1.2 File Generation][fileGeneration]
 
 3.2 Entities and behaviours(Robots, humans, animals)
 * [3.2.1 Entity Superclass][NotDone]
@@ -44,6 +43,7 @@
 * [Week 4 Progress Demo Slides][w4slides]
 * [Week 6 Final Demo Slides][w6slides]
 
+[fileGeneration]:https://github.com/Ofekw/SoftEng-306-Project-1/wiki/3.1.2-File-Generation
 [carrierQueue]: https://github.com/Ofekw/SoftEng-306-Project-1/wiki/The-Carrier-Queue
 [robotCarrier]: https://github.com/Ofekw/SoftEng-306-Project-1/wiki/3.2.3-Robot-Carrier
 [entityTopics]: https://github.com/Ofekw/SoftEng-306-Project-1/wiki/3.2.7-Entity-Topics
