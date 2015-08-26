@@ -29,7 +29,7 @@
 * [3.2.6 Tractor??][home]
 
 3.3 Special services and features
-* [3.3.1 Graphical User Interface (GUI)][home]
+* [3.3.1 Graphical User Interface (GUI)][gui]
 * [3.3.2 Webservice robot display][home]
 
 ##4.0 Project Planning and management
@@ -40,13 +40,5 @@
 
 
 
-
-
-
-
-
-
-
-
-
 [home]: https://github.com/Ofekw/SoftEng-306-Project-1/wiki
+[gui]: https://github.com/Ofekw/SoftEng-306-Project-1/wiki/3.3.1-Graphical-User-Interface-%28GUI%29
