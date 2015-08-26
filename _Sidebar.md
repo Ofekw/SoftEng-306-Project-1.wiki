@@ -23,6 +23,8 @@
 
 3.2 Entities and behaviours (Robots, humans, animals)
 * [3.2.1 Entity Superclass][NotDone]
+* [3.2.2 Robot Path Finding][pathFinding]
+* [3.2.2 Robot Entity Detection][entityDetection]
 * [3.2.2 Robot Pickers][robotPicker]
 * [3.2.3 Robot Carriers][robotCarrier]
 * [3.2.3 Carrier Queue (Change numbers after everyone has done their part)][carrierQueue]
@@ -49,6 +51,8 @@
 * [Week 4 Progress Demo Slides][w4slides]
 * [Week 6 Final Demo Slides][w6slides]
 
+[entityDetection]:https://github.com/Ofekw/SoftEng-306-Project-1/wiki/3.2.2-Robot-Entity-Detection
+[pathFinding]:https://github.com/Ofekw/SoftEng-306-Project-1/wiki/3.2.2-Robot-Path-Finding
 [robotPicker]:https://github.com/Ofekw/SoftEng-306-Project-1/wiki/3.2.2-Robot-Pickers
 [runScript]:https://github.com/Ofekw/SoftEng-306-Project-1/wiki/3.1.1-Run-script
 [projectConfiguration]:https://github.com/Ofekw/SoftEng-306-Project-1/wiki/2.1-Project-Configuration
