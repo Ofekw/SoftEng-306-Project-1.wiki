@@ -29,6 +29,7 @@
 * [3.2.4 Humans][NotDone]
 * [3.2.5 Animals][NotDone]
 * [3.2.6 Tractor??][NotDone]
+* [3.2.7 Entity Topics] [entityTopics]
 
 3.3 Special services and features
 * [3.3.1 Graphical User Interface (GUI)][gui]
@@ -43,7 +44,7 @@
 * [Week 6 Final Demo Slides][w6slides]
 
 
-
+[enityTopics] https://github.com/Ofekw/SoftEng-306-Project-1/wiki/3.2.7-Entity-Topics
 [home]: https://github.com/Ofekw/SoftEng-306-Project-1/wiki
 [sdmethod]: https://github.com/Ofekw/SoftEng-306-Project-1/wiki/1.1-Software-Development-Methodology
 [pDiff]: https://github.com/Ofekw/SoftEng-306-Project-1/wiki/1.2-Project-differentiators
