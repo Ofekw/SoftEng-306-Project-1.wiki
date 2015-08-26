@@ -1,5 +1,6 @@
 # ROS Project Documentation
-##Home[home]
+##[Project Home][home]
+
 ##1.0 Introduction
 * [1.1 Software Development Methodology][home]
 * [1.2 Project differentiators][home]
