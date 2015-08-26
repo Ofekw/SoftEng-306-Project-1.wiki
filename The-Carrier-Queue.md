@@ -9,7 +9,7 @@ How the picker and carrier queue interact
 
 At any point where a carrier is waiting to perform collection, it will send a request to the queue for an available picker. If there is a picker waiting for collection, the carrier queue node will send back a message containing the id of the picker which is ready for collection. This action leads the carrier queue to remove the picker id from its queue and add it to a list of pickers currently being targeted. The carrier uses this id as well as the array of picker locations. And begins a collection run.
 
+![ROS](https://github.com/Ofekw/SoftEng-306-Project-1/blob/master/resources/kiwi_transfer.png?raw=true)  
+How the carrier and carrier queue interact
+
 Once the transfer of kiwifruit is complete, the carrier messages the queue node to tell it that the picker is now picking again, and is removed from the list of targeted pickers. After the carrier returns home, it will begin to message the Carrier_Queue for requests again.
-
-
-![ROS](https://github.com/Ofekw/SoftEng-306-Project-1/blob/master/resources/kiwi_transfer.png?raw=true)
