@@ -23,7 +23,7 @@
 
 3.2 Entities and behaviours (Robots, humans, animals)
 * [3.2.1 Entity Superclass][NotDone]
-* [3.2.2 Robot Pickers][NotDone]
+* [3.2.2 Robot Pickers][robotPicker]
 * [3.2.3 Robot Carriers][robotCarrier]
 * [3.2.3 Carrier Queue (Change numbers after everyone has done their part)][carrierQueue]
 * [3.2.4 Humans][NotDone]
@@ -43,6 +43,7 @@
 * [Week 4 Progress Demo Slides][w4slides]
 * [Week 6 Final Demo Slides][w6slides]
 
+[robotPicker]:https://github.com/Ofekw/SoftEng-306-Project-1/wiki/3.2.2-Robot-Pickers)
 [runScript]:https://github.com/Ofekw/SoftEng-306-Project-1/wiki/3.1.1-Run-script
 [projectConfiguration]:https://github.com/Ofekw/SoftEng-306-Project-1/wiki/2.1-Project-Configuration
 [fileGeneration]:https://github.com/Ofekw/SoftEng-306-Project-1/wiki/3.1.2-File-Generation
