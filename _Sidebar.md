@@ -35,9 +35,15 @@
 * [3.3.1 Graphical User Interface (GUI)][gui]
 * [3.3.2 Webservice robot display][NotDone]
 
+
 ##4.0 Project Planning and management
 * [4.1 Project plan][NotDone]
-* [4.2 Meeting minutes][minutes]
+* [4.2 System requirements and Technical specifications][NotDone]
+* [4.3 Key Factors][NotDone]
+* [4.4 System Design][NotDone]
+* [4.5 Time spent???][NotDone]
+* [4.6 Testing and integration overview][NotDone]
+* [4.7 Meeting minutes][minutes]
 
 ##Miscellaneous resources
 * [Week 4 Progress Demo Slides][w4slides]
