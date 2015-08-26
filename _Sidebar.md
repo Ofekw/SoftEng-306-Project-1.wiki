@@ -2,7 +2,7 @@
 ##[Project Home][home]
 
 ##1.0 Introduction
-* [1.1 Software Development Methodology][NotDone]
+* [1.1 Software Development Methodology][sdmethod]
 * [1.2 Project differentiators][NotDone]
 
 ##2.0 User Manual 
@@ -45,6 +45,7 @@
 
 
 [home]: https://github.com/Ofekw/SoftEng-306-Project-1/wiki
+[sdmethod]: https://github.com/Ofekw/SoftEng-306-Project-1/wiki/1.1-Software-Development-Methodology
 [usingGui]: https://github.com/Ofekw/SoftEng-306-Project-1/wiki/2.3-Using-the-GUI
 [gui]: https://github.com/Ofekw/SoftEng-306-Project-1/wiki/3.3.1-Graphical-User-Interface-%28GUI%29
 [minutes]: https://github.com/Ofekw/SoftEng-306-Project-1/wiki/4.2-Meeting-minutes
