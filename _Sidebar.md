@@ -43,7 +43,7 @@
 * [4.2 System requirements and Technical specifications][NotDone]
 * [4.3 Key Factors][NotDone]
 * [4.4 System Design][NotDone]
-* [4.5 Time spent???][NotDone]
+* [4.5 Time spent][timeSpent]
 * [4.6 Testing and integration overview][NotDone]
 * [4.7 Meeting minutes][minutes]
 
@@ -51,6 +51,7 @@
 * [Week 4 Progress Demo Slides][w4slides]
 * [Week 6 Final Demo Slides][w6slides]
 
+[timeSpent]:https://github.com/Ofekw/SoftEng-306-Project-1/wiki/4.5-Time-spent
 [debugging]:https://github.com/Ofekw/SoftEng-306-Project-1/wiki/3.3.3-Debugging-mode
 [webservicerd]:https://github.com/Ofekw/SoftEng-306-Project-1/wiki/3.3.2-Webservice-robot-display
 [launchingTheProgram]:https://github.com/Ofekw/SoftEng-306-Project-1/wiki/2.2-Launching-the-program
