@@ -23,8 +23,6 @@
 
 3.2 Entities and behaviours (Robots, humans, animals)
 * [3.2.1 Entity Superclass][NotDone]
-* [3.2.2 Robot Path Finding][pathFinding]
-* [3.2.2 Robot Entity Detection][entityDetection]
 * [3.2.2 Robot Pickers][robotPicker]
 * [3.2.3 Robot Carriers][robotCarrier]
 * [3.2.3 Carrier Queue (Change numbers after everyone has done their part)][carrierQueue]
@@ -39,7 +37,7 @@
 
 
 ##4.0 Project Planning and management
-* [4.1 Project plan][NotDone]
+* [4.1 Project plan][plan]
 * [4.2 System requirements and Technical specifications][NotDone]
 * [4.3 Key Factors][NotDone]
 * [4.4 System Design][NotDone]
@@ -51,8 +49,7 @@
 * [Week 4 Progress Demo Slides][w4slides]
 * [Week 6 Final Demo Slides][w6slides]
 
-[entityDetection]:https://github.com/Ofekw/SoftEng-306-Project-1/wiki/3.2.2-Robot-Entity-Detection
-[pathFinding]:https://github.com/Ofekw/SoftEng-306-Project-1/wiki/3.2.2-Robot-Path-Finding
+[plan]:https://github.com/Ofekw/SoftEng-306-Project-1/wiki/4.1-Project-plan
 [robotPicker]:https://github.com/Ofekw/SoftEng-306-Project-1/wiki/3.2.2-Robot-Pickers
 [runScript]:https://github.com/Ofekw/SoftEng-306-Project-1/wiki/3.1.1-Run-script
 [projectConfiguration]:https://github.com/Ofekw/SoftEng-306-Project-1/wiki/2.1-Project-Configuration
