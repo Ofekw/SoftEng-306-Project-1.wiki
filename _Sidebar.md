@@ -38,7 +38,9 @@
 * [4.1 Project plan][NotDone]
 * [4.2 Meeting minutes][minutes]
 
-
+##Miscellaneous resources
+*[Week 4 Progress Demo Slides][w4slides]
+*[Week 6 Final Demo Slides][w6slides]
 
 
 
