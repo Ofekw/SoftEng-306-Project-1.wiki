@@ -36,7 +36,7 @@
 3.3 Special services and features
 * [3.3.1 Graphical User Interface (GUI)][gui]
 * [3.3.2 Webservice robot display][NotDone]
-
+* [3.3.3 Debugging mode][NotDone]
 
 ##4.0 Project Planning and management
 * [4.1 Project plan][plan]
