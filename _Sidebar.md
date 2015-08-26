@@ -43,7 +43,7 @@
 * [Week 4 Progress Demo Slides][w4slides]
 * [Week 6 Final Demo Slides][w6slides]
 
-[robotPicker]:https://github.com/Ofekw/SoftEng-306-Project-1/wiki/3.2.2-Robot-Pickers)
+[robotPicker]:https://github.com/Ofekw/SoftEng-306-Project-1/wiki/3.2.2-Robot-Pickers
 [runScript]:https://github.com/Ofekw/SoftEng-306-Project-1/wiki/3.1.1-Run-script
 [projectConfiguration]:https://github.com/Ofekw/SoftEng-306-Project-1/wiki/2.1-Project-Configuration
 [fileGeneration]:https://github.com/Ofekw/SoftEng-306-Project-1/wiki/3.1.2-File-Generation
