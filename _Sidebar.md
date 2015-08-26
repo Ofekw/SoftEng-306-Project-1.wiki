@@ -9,18 +9,18 @@
 * [2.3 Using the GUI][home]
 * [2.4 Using the Webservice][home]
 * [2.5 Using the Webservice][home]
-* 2.5 Testing
+2.5 Testing
 * [2.5.1 Testing 1..][home]
 * [2.5.2 Testing 2..][home]
 * [2.5.3 Testing 3..][home]
 
 ## 3.0 Documentation
-* 3.1 Launch Infrastructure
+3.1 Launch Infrastructure
 * [3.1.1 Run script][home]
 * [3.1.2 World Generation][home]
 * [3.1.3 Entity Generation][home]
 
-* 3.2 Entities and behaviours(Robots, humans, animals)
+3.2 Entities and behaviours(Robots, humans, animals)
 * [3.2.1 Entity Superclass][home]
 * [3.2.2 Robot Pickers][home]
 * [3.2.3 Robot Carriers][home]
