@@ -48,3 +48,5 @@
 [usingGui]: https://github.com/Ofekw/SoftEng-306-Project-1/wiki/2.3-Using-the-GUI
 [gui]: https://github.com/Ofekw/SoftEng-306-Project-1/wiki/3.3.1-Graphical-User-Interface-%28GUI%29
 [minutes]: https://github.com/Ofekw/SoftEng-306-Project-1/wiki/4.2-Meeting-minutes
+[w4slides]: https://docs.google.com/presentation/d/1GV0QSyZGotD0vph5e2w0grYIZAEsAtlA0Utg62jQHmA/edit?usp=sharing
+[w6slides]: https://docs.google.com/presentation/d/1Qcsqt58HCFeJOuI-JVPZUYT2udY_P-lRSfFezdhho6c/edit?usp=sharing
