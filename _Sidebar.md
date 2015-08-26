@@ -7,7 +7,7 @@
 
 ##2.0 User Manual 
 * [2.1 Project Configuration][projectConfiguration]
-* [2.2 Launching the program][NotDone]
+* [2.2 Launching the program][launchingTheProgram]
 * [2.3 Using the GUI][usingGui]
 * [2.4 Using the Webservice][NotDone]
 
@@ -51,6 +51,7 @@
 * [Week 4 Progress Demo Slides][w4slides]
 * [Week 6 Final Demo Slides][w6slides]
 
+[launchingTheProgram]https://github.com/Ofekw/SoftEng-306-Project-1/wiki/2.2-Launching-the-program
 [entityDetection]:https://github.com/Ofekw/SoftEng-306-Project-1/wiki/3.2.2-Robot-Entity-Detection
 [pathFinding]:https://github.com/Ofekw/SoftEng-306-Project-1/wiki/3.2.2-Robot-Path-Finding
 [plan]:https://github.com/Ofekw/SoftEng-306-Project-1/wiki/4.1-Project-plan
