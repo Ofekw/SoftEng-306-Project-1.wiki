@@ -8,7 +8,7 @@
 ##2.0 User Manual 
 * [2.1 Project Configuration][NotDone]
 * [2.2 Launching the program][NotDone]
-* [2.3 Using the GUI]NotDone[]
+* [2.3 Using the GUI][usingGui]
 * [2.4 Using the Webservice][NotDone]
 
 2.5 Testing
@@ -43,5 +43,6 @@
 
 
 [home]: https://github.com/Ofekw/SoftEng-306-Project-1/wiki
+[usingGui]: https://github.com/Ofekw/SoftEng-306-Project-1/wiki/2.3-Using-the-GUI
 [gui]: https://github.com/Ofekw/SoftEng-306-Project-1/wiki/3.3.1-Graphical-User-Interface-%28GUI%29
 [minutes]: https://github.com/Ofekw/SoftEng-306-Project-1/wiki/4.2-Meeting-minutes
