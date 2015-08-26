@@ -2,14 +2,14 @@
 ##[Project Home][home]
 
 ##1.0 Introduction
-* [1.1 Software Development Methodology][home]
-* [1.2 Project differentiators][home]
+* [1.1 Software Development Methodology][]
+* [1.2 Project differentiators][]
 
 ##2.0 User Manual 
-* [2.1 Project Configuration][home]
-* [2.2 Launching the program][home]
-* [2.3 Using the GUI][home]
-* [2.4 Using the Webservice][home]
+* [2.1 Project Configuration][]
+* [2.2 Launching the program][]
+* [2.3 Using the GUI][]
+* [2.4 Using the Webservice][]
 
 2.5 Testing
 * [2.5.1 Testing 1..][home]
