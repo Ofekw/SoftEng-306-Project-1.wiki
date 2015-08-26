@@ -21,7 +21,7 @@
 * [3.1.1 Run script][NotDone]
 * [3.1.2 File Generation][fileGeneration]
 
-3.2 Entities and behaviours(Robots, humans, animals)
+3.2 Entities and behaviours (Robots, humans, animals)
 * [3.2.1 Entity Superclass][NotDone]
 * [3.2.2 Robot Pickers][NotDone]
 * [3.2.3 Robot Carriers][robotCarrier]
