@@ -36,7 +36,7 @@
 
 ##4.0 Project Planning and management
 * [4.1 Project plan][NotDone]
-* [4.2 Meeting minutes][NotDone]
+* [4.2 Meeting minutes][minutes]
 
 
 
@@ -44,3 +44,4 @@
 
 [home]: https://github.com/Ofekw/SoftEng-306-Project-1/wiki
 [gui]: https://github.com/Ofekw/SoftEng-306-Project-1/wiki/3.3.1-Graphical-User-Interface-%28GUI%29
+[minutes]: https://github.com/Ofekw/SoftEng-306-Project-1/wiki/4.2-Meeting-minutes
