@@ -36,7 +36,7 @@
 3.3 Special services and features
 * [3.3.1 Graphical User Interface (GUI)][gui]
 * [3.3.2 Webservice robot display][webservicerd]
-* [3.3.3 Debugging mode][NotDone]
+* [3.3.3 Debugging mode][debugging]
 
 ##4.0 Project Planning and management
 * [4.1 Project plan][plan]
@@ -51,6 +51,7 @@
 * [Week 4 Progress Demo Slides][w4slides]
 * [Week 6 Final Demo Slides][w6slides]
 
+[debugging]:https://github.com/Ofekw/SoftEng-306-Project-1/wiki/3.3.3-Debugging-mode
 [webservicerd]:https://github.com/Ofekw/SoftEng-306-Project-1/wiki/3.3.2-Webservice-robot-display
 [launchingTheProgram]:https://github.com/Ofekw/SoftEng-306-Project-1/wiki/2.2-Launching-the-program
 [entityDetection]:https://github.com/Ofekw/SoftEng-306-Project-1/wiki/3.2.2-Robot-Entity-Detection
