@@ -44,7 +44,7 @@
 * [Week 6 Final Demo Slides][w6slides]
 
 
-[enityTopics] https://github.com/Ofekw/SoftEng-306-Project-1/wiki/3.2.7-Entity-Topics
+[enityTopics]: https://github.com/Ofekw/SoftEng-306-Project-1/wiki/3.2.7-Entity-Topics
 [home]: https://github.com/Ofekw/SoftEng-306-Project-1/wiki
 [sdmethod]: https://github.com/Ofekw/SoftEng-306-Project-1/wiki/1.1-Software-Development-Methodology
 [pDiff]: https://github.com/Ofekw/SoftEng-306-Project-1/wiki/1.2-Project-differentiators
