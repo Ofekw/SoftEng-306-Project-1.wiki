@@ -22,7 +22,7 @@
 * [3.1.2 File Generation][fileGeneration]
 
 3.2 Entities and behaviours (Robots, humans, animals)
-* [3.2.1 Entity Superclass][NotDone]
+* [3.2.1 Entity Superclass][superClass]
 * [3.2.2 Robot Entity Detection][entityDetection]
 * [3.2.2 Robot Path Finding][pathFinding]
 * [3.2.2 Robot Pickers][robotPicker]
@@ -81,3 +81,4 @@
 [testScript]: https://github.com/Ofekw/SoftEng-306-Project-1/wiki/2.5.1-Test-Script
 [humans]: https://github.com/Ofekw/SoftEng-306-Project-1/wiki/3.2.4-Humans
 [animals]: https://github.com/Ofekw/SoftEng-306-Project-1/wiki/3.2.5-Animals
+[superClass]: https://github.com/Ofekw/SoftEng-306-Project-1/wiki/3.2.1-Entity-Superclass
