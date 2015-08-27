@@ -27,7 +27,7 @@
 * [3.2.2 Robot Path Finding][pathFinding]
 * [3.2.2 Robot Pickers][robotPicker]
 * [3.2.3 Robot Carriers][robotCarrier]
-* [3.2.3 Carrier Queue][carrierQueue]
+* [    3.2.3.1 Carrier Queue][carrierQueue]
 * [3.2.4 Humans][humans]
 * [3.2.5 Animals][animals]
 * [3.2.7 Entity Topics][entityTopics]
