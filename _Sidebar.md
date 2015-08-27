@@ -28,8 +28,8 @@
 * [3.2.2 Robot Pickers][robotPicker]
 * [3.2.3 Robot Carriers][robotCarrier]
 * [3.2.3 Carrier Queue (Change numbers after everyone has done their part)][carrierQueue]
-* [3.2.4 Humans][human]
-* [3.2.5 Animals][animal]
+* [3.2.4 Humans][humans]
+* [3.2.5 Animals][animals]
 * [3.2.7 Entity Topics][entityTopics]
 
 3.3 Special services and features
