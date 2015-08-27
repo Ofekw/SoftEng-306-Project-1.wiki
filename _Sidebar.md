@@ -41,7 +41,7 @@
 ##4.0 Project Planning and management
 * [4.1 Project plan][plan]
 * [4.2 System requirements and Technical specifications][NotDone]
-* [4.3 Key Factors][NotDone]
+* [4.3 Key Factors and Constraints][keyFactors]
 * [4.4 System Design][NotDone]
 * [4.5 Time spent][timeSpent]
 * [4.6 Testing and integration overview][NotDone]
@@ -51,6 +51,7 @@
 * [Week 4 Progress Demo Slides][w4slides]
 * [Week 6 Final Demo Slides][w6slides]
 
+[keyFactors]:https://github.com/Ofekw/SoftEng-306-Project-1/wiki/4.3-Key-Factors-and-Contraints
 [timeSpent]:https://github.com/Ofekw/SoftEng-306-Project-1/wiki/4.5-Time-spent
 [debugging]:https://github.com/Ofekw/SoftEng-306-Project-1/wiki/3.3.3-Debugging-mode
 [webservicerd]:https://github.com/Ofekw/SoftEng-306-Project-1/wiki/3.3.2-Webservice-robot-display
