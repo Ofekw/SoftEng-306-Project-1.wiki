@@ -14,7 +14,7 @@
 2.5 Testing
 * [2.5.1 Test Convention][testConvention]
 * [2.5.2 Test Suite][testSuite]
-* [2.5.3 Test Script][NotDone]
+* [2.5.3 Test Script][testScript]
 
 ## 3.0 Documentation
 3.1 Launch Infrastructure
@@ -78,3 +78,4 @@
 [w6slides]: https://docs.google.com/presentation/d/1Qcsqt58HCFeJOuI-JVPZUYT2udY_P-lRSfFezdhho6c/edit?usp=sharing
 [testSuite]: https://github.com/Ofekw/SoftEng-306-Project-1/wiki/2.5.2-Test-Suite
 [testConvention]: https://github.com/Ofekw/SoftEng-306-Project-1/wiki/2.5.1-Test-Convention
+[testScript]: https://github.com/Ofekw/SoftEng-306-Project-1/wiki/2.5.3-Test-Script
