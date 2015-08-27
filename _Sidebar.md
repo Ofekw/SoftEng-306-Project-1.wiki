@@ -12,9 +12,9 @@
 * [2.4 Using the Webservice][usingWeb]
 
 2.5 Testing
-* [2.5.1 Testing 1..][NotDone]
-* [2.5.2 Testing 2..][NotDone]
-* [2.5.3 Testing 3..][NotDone]
+* [2.5.1 Test Convention][NotDone]
+* [2.5.2 Test Suite][NotDone]
+* [2.5.3 Test Script][NotDone]
 
 ## 3.0 Documentation
 3.1 Launch Infrastructure
