@@ -79,3 +79,4 @@
 [testSuite]: https://github.com/Ofekw/SoftEng-306-Project-1/wiki/2.5.2-Test-Suite
 [testConvention]: https://github.com/Ofekw/SoftEng-306-Project-1/wiki/2.5.1-Test-Convention
 [testScript]: https://github.com/Ofekw/SoftEng-306-Project-1/wiki/2.5.3-Test-Script
+[humans]: https://github.com/Ofekw/SoftEng-306-Project-1/wiki/3.2.4-Humans
