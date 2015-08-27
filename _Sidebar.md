@@ -40,7 +40,7 @@
 
 ##4.0 Project Planning and management
 * [4.1 Project plan][plan]
-* [4.2 System requirements and Technical specifications][NotDone]
+* [4.2 System requirements and Technical specifications][sysReq]
 * [4.3 Key Factors and Constraints][keyFactors]
 * [4.4 System Design][sysDesign]
 * [4.5 Time spent][timeSpent]
@@ -51,6 +51,7 @@
 * [Week 4 Progress Demo Slides][w4slides]
 * [Week 6 Final Demo Slides][w6slides]
 
+[sysReq]:https://github.com/Ofekw/SoftEng-306-Project-1/wiki/4.2-System-requirements-and-Technical-specifications
 [sysDesign]:https://github.com/Ofekw/SoftEng-306-Project-1/wiki/4.4-System-Design
 [usingWeb]:https://github.com/Ofekw/SoftEng-306-Project-1/wiki/2.4-Using-the-Webservice
 [keyFactors]:https://github.com/Ofekw/SoftEng-306-Project-1/wiki/4.3-Key-Factors-and-Contraints
