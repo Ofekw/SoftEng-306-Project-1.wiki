@@ -43,7 +43,7 @@
 * [4.3 Key Factors and Constraints][keyFactors]
 * [4.4 System Design][sysDesign]
 * [4.5 Time spent][timeSpent]
-* [4.6 Testing and integration overview][NotDone]
+* [4.6 Testing and integration overview][testingOverview]
 * [4.7 Meeting minutes][minutes]
 
 ##Miscellaneous resources
@@ -82,3 +82,4 @@
 [humans]: https://github.com/Ofekw/SoftEng-306-Project-1/wiki/3.2.4-Humans
 [animals]: https://github.com/Ofekw/SoftEng-306-Project-1/wiki/3.2.5-Animals
 [superClass]: https://github.com/Ofekw/SoftEng-306-Project-1/wiki/3.2.1-Entity-Superclass
+[testingOverview]: https://github.com/Ofekw/SoftEng-306-Project-1/wiki/4.6-Testing-and-integration-overview
