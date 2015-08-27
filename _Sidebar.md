@@ -80,3 +80,4 @@
 [testConvention]: https://github.com/Ofekw/SoftEng-306-Project-1/wiki/2.5.3-Test-Convention
 [testScript]: https://github.com/Ofekw/SoftEng-306-Project-1/wiki/2.5.1-Test-Script
 [humans]: https://github.com/Ofekw/SoftEng-306-Project-1/wiki/3.2.4-Humans
+[animals]: https://github.com/Ofekw/SoftEng-306-Project-1/wiki/3.2.5-Animals
