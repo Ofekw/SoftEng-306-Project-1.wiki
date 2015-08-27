@@ -27,7 +27,7 @@
 * [3.2.2 Robot Path Finding][pathFinding]
 * [3.2.2 Robot Pickers][robotPicker]
 * [3.2.3 Robot Carriers][robotCarrier]
-* [3.2.3 Carrier Queue (Change numbers after everyone has done their part)][carrierQueue]
+* [3.2.3 Carrier Queue][carrierQueue]
 * [3.2.4 Humans][humans]
 * [3.2.5 Animals][animals]
 * [3.2.7 Entity Topics][entityTopics]
@@ -65,7 +65,7 @@
 [runScript]:https://github.com/Ofekw/SoftEng-306-Project-1/wiki/3.1.1-Run-script
 [projectConfiguration]:https://github.com/Ofekw/SoftEng-306-Project-1/wiki/2.1-Project-Configuration
 [fileGeneration]:https://github.com/Ofekw/SoftEng-306-Project-1/wiki/3.1.2-File-Generation
-[carrierQueue]: https://github.com/Ofekw/SoftEng-306-Project-1/wiki/The-Carrier-Queue
+[carrierQueue]: https://github.com/Ofekw/SoftEng-306-Project-1/wiki/3.2.3.1-Carrier-Queue
 [robotCarrier]: https://github.com/Ofekw/SoftEng-306-Project-1/wiki/3.2.3-Robot-Carrier
 [entityTopics]: https://github.com/Ofekw/SoftEng-306-Project-1/wiki/3.2.7-Entity-Topics
 [home]: https://github.com/Ofekw/SoftEng-306-Project-1/wiki
