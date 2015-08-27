@@ -11,7 +11,7 @@
 * [2.3 Using the GUI][usingGui]
 * [2.4 Using the Webservice][usingWeb]
 
-2.5 Testing
+##2.5 Testing
 * [2.5.1 Test Convention][testConvention]
 * [2.5.2 Test Suite][testSuite]
 * [2.5.3 Test Script][testScript]
