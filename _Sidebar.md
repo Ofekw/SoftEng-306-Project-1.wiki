@@ -9,7 +9,7 @@
 * [2.1 Project Configuration][projectConfiguration]
 * [2.2 Launching the program][launchingTheProgram]
 * [2.3 Using the GUI][usingGui]
-* [2.4 Using the Webservice][NotDone]
+* [2.4 Using the Webservice][usingWeb]
 
 2.5 Testing
 * [2.5.1 Testing 1..][NotDone]
@@ -51,6 +51,7 @@
 * [Week 4 Progress Demo Slides][w4slides]
 * [Week 6 Final Demo Slides][w6slides]
 
+[usingWeb]:https://github.com/Ofekw/SoftEng-306-Project-1/wiki/2.4-Using-the-Webservice
 [keyFactors]:https://github.com/Ofekw/SoftEng-306-Project-1/wiki/4.3-Key-Factors-and-Contraints
 [timeSpent]:https://github.com/Ofekw/SoftEng-306-Project-1/wiki/4.5-Time-spent
 [debugging]:https://github.com/Ofekw/SoftEng-306-Project-1/wiki/3.3.3-Debugging-mode
