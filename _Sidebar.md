@@ -12,9 +12,9 @@
 * [2.4 Using the Webservice][usingWeb]
 
 ##2.5 Testing
-* [2.5.1 Test Convention][testConvention]
+* [2.5.1 Test Script][testScript]
 * [2.5.2 Test Suite][testSuite]
-* [2.5.3 Test Script][testScript]
+* [2.5.3 Test Convention][testConvention]
 
 ## 3.0 Documentation
 3.1 Launch Infrastructure
@@ -77,6 +77,6 @@
 [w4slides]: https://docs.google.com/presentation/d/1GV0QSyZGotD0vph5e2w0grYIZAEsAtlA0Utg62jQHmA/edit?usp=sharing
 [w6slides]: https://docs.google.com/presentation/d/1Qcsqt58HCFeJOuI-JVPZUYT2udY_P-lRSfFezdhho6c/edit?usp=sharing
 [testSuite]: https://github.com/Ofekw/SoftEng-306-Project-1/wiki/2.5.2-Test-Suite
-[testConvention]: https://github.com/Ofekw/SoftEng-306-Project-1/wiki/2.5.1-Test-Convention
-[testScript]: https://github.com/Ofekw/SoftEng-306-Project-1/wiki/2.5.3-Test-Script
+[testConvention]: https://github.com/Ofekw/SoftEng-306-Project-1/wiki/2.5.3-Test-Convention
+[testScript]: https://github.com/Ofekw/SoftEng-306-Project-1/wiki/2.5.1-Test-Script
 [humans]: https://github.com/Ofekw/SoftEng-306-Project-1/wiki/3.2.4-Humans
