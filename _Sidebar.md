@@ -24,13 +24,14 @@
 3.2 Entities and behaviours (Robots, humans, animals)
 * [3.2.1 Entity Superclass][superClass]
  * [3.2.1.1 Entity Movement][entMove]
-* [3.2.2 Robot Entity Detection][entityDetection]
-* [3.2.2 Robot Path Finding][pathFinding]
-* [3.2.2 Robot Pickers][robotPicker]
-* [3.2.3 Robot Carriers][robotCarrier]
- * [3.2.3.1 Carrier Queue][carrierQueue]
-* [3.2.4 Humans][humans]
-* [3.2.5 Animals][animals]
+* 3.2.2 Robot Entity
+ * [3.2.2.1 Robot Entity Detection][entityDetection]
+ * [3.2.2.2 Robot Path Finding][pathFinding]
+* [3.2.3 Robot Pickers][robotPicker]
+* [3.2.4 Robot Carriers][robotCarrier]
+ * [3.2.4.1 Carrier Queue][carrierQueue]
+* [3.2.5 Humans][humans]
+* [3.2.6 Animals][animals]
 * [3.2.7 Entity Topics][entityTopics]
 
 3.3 Special services and features
