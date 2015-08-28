@@ -78,7 +78,7 @@
 [pDiff]: https://github.com/Ofekw/SoftEng-306-Project-1/wiki/1.2-Project-differentiation-and-competitive-advantage
 [usingGui]: https://github.com/Ofekw/SoftEng-306-Project-1/wiki/2.3-Using-the-GUI
 [gui]: https://github.com/Ofekw/SoftEng-306-Project-1/wiki/3.3.1-Graphical-User-Interface-%28GUI%29
-[minutes]: https://github.com/Ofekw/SoftEng-306-Project-1/wiki/4.2-Meeting-minutes
+[minutes]: https://github.com/Ofekw/SoftEng-306-Project-1/wiki/4.8-Meeting-minutes
 [w4slides]: https://docs.google.com/presentation/d/1GV0QSyZGotD0vph5e2w0grYIZAEsAtlA0Utg62jQHmA/edit?usp=sharing
 [w6slides]: https://docs.google.com/presentation/d/1Qcsqt58HCFeJOuI-JVPZUYT2udY_P-lRSfFezdhho6c/edit?usp=sharing
 [testSuite]: https://github.com/Ofekw/SoftEng-306-Project-1/wiki/2.5.2-Test-Suite
@@ -87,4 +87,4 @@
 [humans]: https://github.com/Ofekw/SoftEng-306-Project-1/wiki/3.2.5-Humans
 [animals]: https://github.com/Ofekw/SoftEng-306-Project-1/wiki/3.2.6-Animals
 [superClass]: https://github.com/Ofekw/SoftEng-306-Project-1/wiki/3.2.1-Entity-Superclass
-[testingOverview]: https://github.com/Ofekw/SoftEng-306-Project-1/wiki/4.6-Testing-and-integration-overview
+[testingOverview]: https://github.com/Ofekw/SoftEng-306-Project-1/wiki/4.7-Testing-and-integration-overview
