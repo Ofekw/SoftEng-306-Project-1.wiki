@@ -42,7 +42,7 @@
 ##4.0 Project Planning and management
 * [4.1 Project plan][plan]
 * [4.2 Git Branching and Merging Etiquette][git]
-* [4.3 System requirements and Technical specifications][sysReq]
+* [4.3 Design Requirements, System requirements and Technical specifications][sysReq]
 * [4.4 Key Factors and Constraints][keyFactors]
 * [4.5 System Design][sysDesign]
 * [4.6 Time spent][timeSpent]
@@ -56,10 +56,10 @@
 [git]:https://github.com/Ofekw/SoftEng-306-Project-1/wiki/4.2-Git-Branching-and-Merging-Etiquette
 [entMove]:https://github.com/Ofekw/SoftEng-306-Project-1/wiki/3.2.1.1-Basic-Entity-Movement
 [sysReq]:https://github.com/Ofekw/SoftEng-306-Project-1/wiki/4.3-Design-Requirements,-System-requirements-and-Technical-specifications
-[sysDesign]:https://github.com/Ofekw/SoftEng-306-Project-1/wiki/4.4-System-Design
+[sysDesign]:https://github.com/Ofekw/SoftEng-306-Project-1/wiki/4.5-System-Design
 [usingWeb]:https://github.com/Ofekw/SoftEng-306-Project-1/wiki/2.4-Using-the-Webservice
-[keyFactors]:https://github.com/Ofekw/SoftEng-306-Project-1/wiki/4.3-Key-Factors-and-Contraints
-[timeSpent]:https://github.com/Ofekw/SoftEng-306-Project-1/wiki/4.5-Time-spent
+[keyFactors]:https://github.com/Ofekw/SoftEng-306-Project-1/wiki/4.4-Key-Factors-and-Constraints
+[timeSpent]:https://github.com/Ofekw/SoftEng-306-Project-1/wiki/4.6-Time-spent
 [debugging]:https://github.com/Ofekw/SoftEng-306-Project-1/wiki/3.3.3-Debugging-mode
 [webservicerd]:https://github.com/Ofekw/SoftEng-306-Project-1/wiki/3.3.2-Webservice-robot-display
 [launchingTheProgram]:https://github.com/Ofekw/SoftEng-306-Project-1/wiki/2.2-Launching-the-program
