@@ -23,6 +23,7 @@
 
 3.2 Entities and behaviours (Robots, humans, animals)
 * [3.2.1 Entity Superclass][superClass]
+ *[3.2.1.1 Entity Movement][entMove]
 * [3.2.2 Robot Entity Detection][entityDetection]
 * [3.2.2 Robot Path Finding][pathFinding]
 * [3.2.2 Robot Pickers][robotPicker]
@@ -50,6 +51,7 @@
 * [Week 4 Progress Demo Slides][w4slides]
 * [Week 6 Final Demo Slides][w6slides]
 
+[entMove]:https://github.com/Ofekw/SoftEng-306-Project-1/wiki/3.2.1.1-Basic-Entity-Movement
 [sysReq]:https://github.com/Ofekw/SoftEng-306-Project-1/wiki/4.2-System-requirements-and-Technical-specifications
 [sysDesign]:https://github.com/Ofekw/SoftEng-306-Project-1/wiki/4.4-System-Design
 [usingWeb]:https://github.com/Ofekw/SoftEng-306-Project-1/wiki/2.4-Using-the-Webservice
