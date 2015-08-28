@@ -63,15 +63,15 @@
 [debugging]:https://github.com/Ofekw/SoftEng-306-Project-1/wiki/3.3.3-Debugging-mode
 [webservicerd]:https://github.com/Ofekw/SoftEng-306-Project-1/wiki/3.3.2-Webservice-robot-display
 [launchingTheProgram]:https://github.com/Ofekw/SoftEng-306-Project-1/wiki/2.2-Launching-the-program
-[entityDetection]:https://github.com/Ofekw/SoftEng-306-Project-1/wiki/3.2.2-Robot-Entity-Detection
-[pathFinding]:https://github.com/Ofekw/SoftEng-306-Project-1/wiki/3.2.2-Robot-Path-Finding
+[entityDetection]:https://github.com/Ofekw/SoftEng-306-Project-1/wiki/3.2.2.1-Robot-Entity-Detection
+[pathFinding]:https://github.com/Ofekw/SoftEng-306-Project-1/wiki/3.2.2.2-Robot-Path-Finding
 [plan]:https://github.com/Ofekw/SoftEng-306-Project-1/wiki/4.1-Project-plan
-[robotPicker]:https://github.com/Ofekw/SoftEng-306-Project-1/wiki/3.2.2-Robot-Pickers
+[robotPicker]:https://github.com/Ofekw/SoftEng-306-Project-1/wiki/3.2.3-Robot-Pickers
 [runScript]:https://github.com/Ofekw/SoftEng-306-Project-1/wiki/3.1.1-Run-script
 [projectConfiguration]:https://github.com/Ofekw/SoftEng-306-Project-1/wiki/2.1-Project-Configuration
 [fileGeneration]:https://github.com/Ofekw/SoftEng-306-Project-1/wiki/3.1.2-File-Generation
-[carrierQueue]: https://github.com/Ofekw/SoftEng-306-Project-1/wiki/3.2.3.1-Carrier-Queue
-[robotCarrier]: https://github.com/Ofekw/SoftEng-306-Project-1/wiki/3.2.3-Robot-Carrier
+[carrierQueue]: https://github.com/Ofekw/SoftEng-306-Project-1/wiki/3.2.4.1-Carrier-Queue
+[robotCarrier]: https://github.com/Ofekw/SoftEng-306-Project-1/wiki/3.2.4-Robot-Carrier
 [entityTopics]: https://github.com/Ofekw/SoftEng-306-Project-1/wiki/3.2.7-Entity-Topics
 [home]: https://github.com/Ofekw/SoftEng-306-Project-1/wiki
 [sdmethod]: https://github.com/Ofekw/SoftEng-306-Project-1/wiki/1.1-Software-Development-Methodology
@@ -84,7 +84,7 @@
 [testSuite]: https://github.com/Ofekw/SoftEng-306-Project-1/wiki/2.5.2-Test-Suite
 [testConvention]: https://github.com/Ofekw/SoftEng-306-Project-1/wiki/2.5.3-Test-Convention
 [testScript]: https://github.com/Ofekw/SoftEng-306-Project-1/wiki/2.5.1-Test-Script
-[humans]: https://github.com/Ofekw/SoftEng-306-Project-1/wiki/3.2.4-Humans
-[animals]: https://github.com/Ofekw/SoftEng-306-Project-1/wiki/3.2.5-Animals
+[humans]: https://github.com/Ofekw/SoftEng-306-Project-1/wiki/3.2.5-Humans
+[animals]: https://github.com/Ofekw/SoftEng-306-Project-1/wiki/3.2.6-Animals
 [superClass]: https://github.com/Ofekw/SoftEng-306-Project-1/wiki/3.2.1-Entity-Superclass
 [testingOverview]: https://github.com/Ofekw/SoftEng-306-Project-1/wiki/4.6-Testing-and-integration-overview
