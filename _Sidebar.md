@@ -23,7 +23,7 @@
 
 3.2 Entities and behaviours (Robots, humans, animals)
 * [3.2.1 Entity Superclass][superClass]
- *[3.2.1.1 Entity Movement][entMove]
+ * [3.2.1.1 Entity Movement][entMove]
 * [3.2.2 Robot Entity Detection][entityDetection]
 * [3.2.2 Robot Path Finding][pathFinding]
 * [3.2.2 Robot Pickers][robotPicker]
