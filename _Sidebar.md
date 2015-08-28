@@ -55,7 +55,7 @@
 
 [git]:https://github.com/Ofekw/SoftEng-306-Project-1/wiki/4.2-Git-Branching-and-Merging-Etiquette
 [entMove]:https://github.com/Ofekw/SoftEng-306-Project-1/wiki/3.2.1.1-Basic-Entity-Movement
-[sysReq]:https://github.com/Ofekw/SoftEng-306-Project-1/wiki/4.2-System-requirements-and-Technical-specifications
+[sysReq]:https://github.com/Ofekw/SoftEng-306-Project-1/wiki/4.3-System-requirements-and-Technical-specifications
 [sysDesign]:https://github.com/Ofekw/SoftEng-306-Project-1/wiki/4.4-System-Design
 [usingWeb]:https://github.com/Ofekw/SoftEng-306-Project-1/wiki/2.4-Using-the-Webservice
 [keyFactors]:https://github.com/Ofekw/SoftEng-306-Project-1/wiki/4.3-Key-Factors-and-Contraints
