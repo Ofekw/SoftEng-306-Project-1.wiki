@@ -7,3 +7,8 @@ Great presentation. Nice demo. Nice environment. Good behaviours. GUI: state is 
 Wiki:
 Good documentation. Could be a bit clearer for a reader to follow and nagivate around. Should have logs of people's work (date, task, hours spent). 
 
+Final:
+Great Demo! Excellent work.
+Wiki. 84 issues. Very nice work. Could not find a log of hours worked. 
+Report. Very nice documentation. Very comprehensive. Good graphics. 
+
